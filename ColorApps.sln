@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ColorPaletteGenerator", "Co
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ColorPicker", "ColorPicker\ColorPicker.csproj", "{3D308C3D-859C-45E7-A4BC-F47C0EE2BB39}"
 EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ExternalClasses.Tests", "ExternalClasses.Tests\ExternalClasses.Tests.csproj", "{42B6D02B-2AAA-4341-9B39-469AC734C7E9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,6 +29,10 @@ Global
 		{3D308C3D-859C-45E7-A4BC-F47C0EE2BB39}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3D308C3D-859C-45E7-A4BC-F47C0EE2BB39}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3D308C3D-859C-45E7-A4BC-F47C0EE2BB39}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42B6D02B-2AAA-4341-9B39-469AC734C7E9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42B6D02B-2AAA-4341-9B39-469AC734C7E9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42B6D02B-2AAA-4341-9B39-469AC734C7E9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42B6D02B-2AAA-4341-9B39-469AC734C7E9}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

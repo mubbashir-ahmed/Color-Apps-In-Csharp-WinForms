@@ -16,6 +16,9 @@ namespace ExternalClasses
             double db = (double)b / 255;
 
             double k = 1 - Math.Max(Math.Max(dr, dg), db);
+            if (k == 1)
+                return "0, 0, 0, 100";
+
             double c = (1 - dr - k) / (1 - k);
             double m = (1 - dg - k) / (1 - k);
             double y = (1 - db - k) / (1 - k);
@@ -75,7 +78,7 @@ namespace ExternalClasses
             double l = (max + min) / 2;
 
             if (diff == 0)
-                return hsl = "0, 0%, 0%";
+                return "0, 0%, " + Math.Round(l * 100, 1) + "%";
 
             s = (l <= 0.5) ? (diff / (max + min)) : (diff / (2 - max - min));
 
